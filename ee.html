@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>love</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="f">
+        <h1 class="g">คิดถึงเค้ามั้ยย</h1>
+
+        <div class="hearts">
+            <button class="h">คิดถึง</button>
+            <h1>💖</h1>
+            <button class="h">ไม่คะ!!!</button>
+        </div>
+    </div>
+
+    <script>
+        const yesBtn = document.querySelectorAll(".h")[0];
+        const noBtn = document.querySelectorAll(".h")[1];
+
+        yesBtn.onclick = () => {
+
+            for (let i = 0; i < 120; i++) {
+
+                const heart = document.createElement("div");
+                heart.innerHTML = "💖";
+                heart.className = "boom";
+
+                heart.style.left = Math.random() * 100 + "vw";
+                heart.style.top = Math.random() * 100 + "vh";
+
+                document.body.appendChild(heart);
+
+                setTimeout(() => {
+                    heart.remove();
+                }, 3000);
+            }
+
+        }
+
+        noBtn.onclick = () => {
+
+            for (let i = 0; i < 120; i++) {
+
+                const cry = document.createElement("div");
+                cry.innerHTML = "😭";
+                cry.className = "boom";
+
+                cry.style.left = Math.random() * 100 + "vw";
+                cry.style.top = Math.random() * 100 + "vh";
+
+                document.body.appendChild(cry);
+
+                setTimeout(() => {
+                    cry.remove();
+                }, 3000);
+            }
+
+        }
+    </script>
+
+</body>
+
+</html>
